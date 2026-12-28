@@ -70,8 +70,8 @@ Each inspected file is assigned one of four severity levels. Only files with a n
 | Level | Description |
 |---|---|
 | `CRITICAL` | Immediate exploitation risk — e.g., SQL injection, command injection, hardcoded secrets/passwords/tokens, authentication bypass, remote code execution. |
-| `MAJOR` | High-risk issues that can lead to data exposure or unauthorized access — e.g., logging entire request payloads or sensitive user data, logging full exception objects or stack traces, insecure deserialization, path traversal, cross-site scripting without output encoding, CSRF on state-changing endpoints. |
-| `MINOR` | Lower-risk issues that could become vulnerabilities under certain conditions — e.g., overly verbose error messages, weak cryptography (MD5/SHA1 for security purposes), missing input validation, use of deprecated security APIs, storing sensitive data in cookies without `Secure`/`HttpOnly` flags. |
+| `MAJOR` | High-risk issues that can lead to data exposure or unauthorized access — e.g., logging entire request payloads or sensitive user data at info level or higher, logging full exception objects or stack traces at info level or higher, insecure deserialization, path traversal, cross-site scripting without output encoding, CSRF on state-changing endpoints. |
+| `MINOR` | Lower-risk issues that could become vulnerabilities under certain conditions — e.g., logging sensitive data or stack traces only at debug or trace level, overly verbose error messages, weak cryptography (MD5/SHA1 for security purposes), missing input validation, use of deprecated security APIs, storing sensitive data in cookies without `Secure`/`HttpOnly` flags. |
 | `NONE` | No security vulnerabilities detected. Files with this severity are excluded from the report. |
 
 ## Configuration

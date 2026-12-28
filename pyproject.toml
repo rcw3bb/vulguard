@@ -8,6 +8,19 @@ authors = [
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.14"
+keywords = ["cli", "security", "static-analysis", "vulnerability-scanner", "code-review", "github-copilot"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
 
 dependencies = [
     "rich (>=15.0.0,<16.0.0)",
@@ -19,7 +32,10 @@ dependencies = [
 ]
 
 [project.urls]
+Homepage = "https://github.com/rcw3bb/vulguard"
 Repository = "https://github.com/rcw3bb/vulguard"
+Changelog = "https://github.com/rcw3bb/vulguard/blob/main/CHANGELOG.md"
+Issues = "https://github.com/rcw3bb/vulguard/issues"
 
 [dependency-groups]
 dev = [
