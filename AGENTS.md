@@ -54,6 +54,7 @@ Run `poetry install` to set up. Format and lint: `poetry run black vulguard; poe
 - When you create or discover new files, update the Tree above.
 - After upgrading `github-copilot-sdk`, run a real `vulguard inspect` on a fixture with a temporary `VULGUARD_CONFIG_DIR`, since unit tests skip the SDK calls (learned 12/28).
 - Sensitive data or stack trace logging is high exposure (`MAJOR`) only at info level or higher; debug/trace is `MINOR` (learned 12/28).
+- Releases that change behaviour (e.g. severity rules or the default model) bump the minor version, not the patch (learned 12/28).
 
 ## Note-taking
 
