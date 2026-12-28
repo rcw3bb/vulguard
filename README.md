@@ -1,6 +1,6 @@
 # Vulguard
 
-[![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.2.1-blue.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 
 > A lightweight CLI security tool that automatically scans source code for vulnerabilities, highlights risky patterns, and guides developers toward safer implementations to strengthen their applications' overall security posture.
@@ -90,7 +90,7 @@ export VULGUARD_CONFIG_DIR="$HOME/.vulguard"
 
 | Section | Key | Default | Description |
 |---|---|---|---|
-| `model` | `model` | `claude-sonnet-4.6` | GitHub Copilot model used for inspection. |
+| `model` | `model` | `claude-sonnet-5.6` | GitHub Copilot model used for inspection. |
 | `model` | `timeout` | `300` | Per-file inspection timeout in seconds. |
 | `retry` | `max-attempts` | `5` | Maximum number of retry attempts on transient errors. |
 | `retry` | `base-delay` | `0.5` | Initial back-off delay in seconds. |

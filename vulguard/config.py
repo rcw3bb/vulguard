@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import CONF_DIR
 
-_DEFAULT_MODEL = "claude-sonnet-4.6"
+_DEFAULT_MODEL = "claude-sonnet-5.6"
 _DEFAULT_TIMEOUT = 300
 _DEFAULT_MAX_ATTEMPTS = 5
 _DEFAULT_BASE_DELAY = 0.5
@@ -45,7 +45,7 @@ class Config:
     def get_model(self) -> str:
         """Returns the configured Copilot model name.
 
-        Falls back to ``claude-sonnet-4.6`` if the key is absent.
+        Falls back to ``claude-sonnet-5.6`` if the key is absent.
 
         :return: The model identifier string.
         """
