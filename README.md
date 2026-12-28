@@ -1,6 +1,6 @@
 # Vulguard
 
-[![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 
 > A lightweight CLI security tool that automatically scans source code for vulnerabilities, highlights risky patterns, and guides developers toward safer implementations to strengthen their applications' overall security posture.
@@ -70,8 +70,8 @@ Each inspected file is assigned one of four severity levels. Only files with a n
 | Level | Description |
 |---|---|
 | `CRITICAL` | Immediate exploitation risk — e.g., SQL injection, command injection, hardcoded secrets/passwords/tokens, authentication bypass, remote code execution. |
-| `MAJOR` | High-risk issues that can lead to data exposure or unauthorized access — e.g., logging entire request payloads or sensitive user data, logging full exception objects or stack traces, insecure deserialization, path traversal, cross-site scripting without output encoding, CSRF on state-changing endpoints. |
-| `MINOR` | Lower-risk issues that could become vulnerabilities under certain conditions — e.g., overly verbose error messages, weak cryptography (MD5/SHA1 for security purposes), missing input validation, use of deprecated security APIs, storing sensitive data in cookies without `Secure`/`HttpOnly` flags. |
+| `MAJOR` | High-risk issues that can lead to data exposure or unauthorized access — e.g., logging entire request payloads or sensitive user data at info level or higher, logging full exception objects or stack traces at info level or higher, insecure deserialization, path traversal, cross-site scripting without output encoding, CSRF on state-changing endpoints. |
+| `MINOR` | Lower-risk issues that could become vulnerabilities under certain conditions — e.g., logging sensitive data or stack traces only at debug or trace level, overly verbose error messages, weak cryptography (MD5/SHA1 for security purposes), missing input validation, use of deprecated security APIs, storing sensitive data in cookies without `Secure`/`HttpOnly` flags. |
 | `NONE` | No security vulnerabilities detected. Files with this severity are excluded from the report. |
 
 ## Configuration
@@ -90,7 +90,7 @@ export VULGUARD_CONFIG_DIR="$HOME/.vulguard"
 
 | Section | Key | Default | Description |
 |---|---|---|---|
-| `model` | `model` | `claude-sonnet-4.6` | GitHub Copilot model used for inspection. |
+| `model` | `model` | `claude-sonnet-5.6` | GitHub Copilot model used for inspection. |
 | `model` | `timeout` | `300` | Per-file inspection timeout in seconds. |
 | `retry` | `max-attempts` | `5` | Maximum number of retry attempts on transient errors. |
 | `retry` | `base-delay` | `0.5` | Initial back-off delay in seconds. |

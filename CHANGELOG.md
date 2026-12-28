@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0 - 2026-12-28
+
+### Added
+
+- Publishing metadata in `pyproject.toml`: keywords, classifiers, and `Homepage`, `Changelog`, and `Issues` project URLs.
+
+### Changed
+
+- Logging sensitive data or stack traces is now rated `MAJOR` only at info level or higher; at debug or trace level it is rated `MINOR`.
+- Default model in the bundled `config.ini` and the fallback used when `model` is absent changed from `claude-sonnet-4.6` to `claude-sonnet-5.6`. An existing `config.ini` in the configuration directory is not updated automatically; set `model` there if it still refers to `claude-sonnet-4.6`.
+- Raised minimum dependency versions: `click` to 8.5.1, `env-dir-bootstrap` to 1.1.0, `github-copilot-sdk` to 1.0.35, and `braincraft` to 1.3.2.
+- Raised minimum development dependency versions: `black` to 26.12.0, `pylint` to 4.2.1, `pytest` to 9.2.0, and `pytest-asyncio` to 1.5.0.
+- GitHub workflows now use `actions/checkout@v7` and `actions/setup-python@v7`.
+
 ## 1.2.0 - 2026-08-21
 
 ### Added

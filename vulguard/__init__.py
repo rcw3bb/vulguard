@@ -9,7 +9,7 @@ safer implementations to strengthen their applications' overall security posture
 
 from env_dir_bootstrap import EnvDirBootstrap
 
-__version__ = "1.2.0"
+__version__ = "1.3.0"
 
 _bootstrapper = EnvDirBootstrap(
     env_var="VULGUARD_CONFIG_DIR",
